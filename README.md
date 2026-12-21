@@ -61,9 +61,12 @@ Shopify Hydrogen store for a DJ and audio equipment retailer, with daily supplie
 
 Full-stack app for a property administration firm: React, TypeScript, Node.js, Prisma, PostgreSQL, REST API integration.
 
-### RingView (in development)
+### El Palco
 
-Pay-per-view streaming MVP: Next.js, Stripe, Supabase, Cloudflare Stream.
+Plataforma de pago por evento para deportes en directo: compra de entradas sin cuenta y chat en tiempo real.
+Next.js, Stripe, Supabase, Cloudflare Stream.
+
+[palcovip.tv](https://palcovip.tv)
 
 <br />
 
